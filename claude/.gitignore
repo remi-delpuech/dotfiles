@@ -1,0 +1,21 @@
+# Filet de sécurité : ne JAMAIS versionner les données sensibles ou locales de ~/.claude.
+# Ce dossier ne devrait contenir que de la config partageable (commands/, settings.json,
+# CLAUDE.md, keybindings.json...). Les règles ci-dessous protègent contre un ajout accidentel.
+
+# Secrets / authentification — ne jamais commit
+.credentials.json
+*.credentials.json
+remote-settings.json
+
+# Données runtime / session, spécifiques à la machine
+projects/
+sessions/
+session-env/
+shell-snapshots/
+backups/
+ide/
+statsig/
+todos/
+history.jsonl
+.last-cleanup
+policy-limits.json
